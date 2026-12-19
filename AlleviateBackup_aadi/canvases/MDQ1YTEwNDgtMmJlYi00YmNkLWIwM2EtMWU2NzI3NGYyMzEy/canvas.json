@@ -1,13 +1,13 @@
 {
   "id": "045a1048-2beb-4bcd-b03a-1e67274f2312",
   "name": "Three Realities",
-  "updatedAt": 1794023198908,
-  "previewUpdatedAt": 1794023198908,
+  "updatedAt": 1795341848423,
+  "previewUpdatedAt": 1795341848423,
   "elements": [
     {
       "type": "text",
-      "version": 459,
-      "versionNonce": 1596020909,
+      "version": 460,
+      "versionNonce": 1747229747,
       "isDeleted": false,
       "id": "x4ZN71Fmr5HO8zzCVfH2W",
       "fillStyle": "solid",
@@ -27,7 +27,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848407,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -112,7 +112,7 @@
       "containerId": "y8SLrqaK8qbHiBeAXFzAo",
       "originalText": "PĀRAMĀRTHIKA (Absolute)",
       "lineHeight": 1.2,
-      "baseline": 43
+      "baseline": 44
     },
     {
       "type": "rectangle",
@@ -182,12 +182,12 @@
       "containerId": "OmA2MYEOBqddwcDvF88E9",
       "originalText": "PRĀTIBHĀSIKA\n(Dream / Illusion / Misperception)\n",
       "lineHeight": 1.2,
-      "baseline": 91
+      "baseline": 92
     },
     {
       "type": "text",
-      "version": 699,
-      "versionNonce": 502484109,
+      "version": 700,
+      "versionNonce": 254325885,
       "isDeleted": false,
       "id": "QJrn3fvwpVnim9wdDYyHC",
       "fillStyle": "solid",
@@ -207,7 +207,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848408,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -222,8 +222,8 @@
     },
     {
       "type": "text",
-      "version": 302,
-      "versionNonce": 408171245,
+      "version": 303,
+      "versionNonce": 1548262867,
       "isDeleted": false,
       "id": "6023T6oIQZhmeCvAl7P2y",
       "fillStyle": "solid",
@@ -243,7 +243,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848409,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -258,8 +258,8 @@
     },
     {
       "type": "text",
-      "version": 442,
-      "versionNonce": 914967885,
+      "version": 443,
+      "versionNonce": 1618418909,
       "isDeleted": false,
       "id": "6RwyYTsi4lMZdXNqV_-Zv",
       "fillStyle": "solid",
@@ -279,7 +279,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848409,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -294,8 +294,8 @@
     },
     {
       "type": "text",
-      "version": 329,
-      "versionNonce": 1475091373,
+      "version": 330,
+      "versionNonce": 1539009395,
       "isDeleted": false,
       "id": "feiMGYDcCD7U82Pb-OBGU",
       "fillStyle": "solid",
@@ -320,7 +320,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198875,
+      "updated": 1795341848409,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -335,8 +335,8 @@
     },
     {
       "type": "text",
-      "version": 714,
-      "versionNonce": 883301901,
+      "version": 715,
+      "versionNonce": 1620670781,
       "isDeleted": false,
       "id": "z3D5rWVgb02lWwVOVmpl8",
       "fillStyle": "solid",
@@ -356,7 +356,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848410,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -371,8 +371,8 @@
     },
     {
       "type": "embeddable",
-      "version": 821,
-      "versionNonce": 633742381,
+      "version": 822,
+      "versionNonce": 1033253725,
       "isDeleted": false,
       "id": "ztlGI3uPBXEdz_yxFVeaJ",
       "fillStyle": "solid",
@@ -394,7 +394,7 @@
         "type": 3
       },
       "boundElements": [],
-      "updated": 1794023198907,
+      "updated": 1795341848355,
       "link": "https://www.youtube.com/watch?v=BieCEmdOj0I&t=10s",
       "locked": false,
       "validated": true
@@ -430,8 +430,8 @@
     },
     {
       "type": "text",
-      "version": 242,
-      "versionNonce": 850287917,
+      "version": 243,
+      "versionNonce": 717456659,
       "isDeleted": false,
       "id": "s8XCAS8EH32q0VXinO_w8",
       "fillStyle": "solid",
@@ -451,7 +451,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848410,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -536,7 +536,7 @@
       "containerId": "m1N3Lrh4nDt3VkQ1DXFSr",
       "originalText": "VYĀVAHĀRIKA \n(Transactional world)\n",
       "lineHeight": 1.2,
-      "baseline": 67
+      "baseline": 68
     },
     {
       "type": "ellipse",
@@ -827,12 +827,12 @@
       "containerId": "sBh9LjLB4ikXu__RtYQlV",
       "originalText": "Mind creates this Simulation using whatever it can  see with eyes,  hear with ears, and tastes and feel what you Sensory organs can  Interpret",
       "lineHeight": 1.25,
-      "baseline": 143
+      "baseline": 146
     },
     {
       "type": "text",
-      "version": 389,
-      "versionNonce": 1778520717,
+      "version": 390,
+      "versionNonce": 2029078941,
       "isDeleted": false,
       "id": "4vGXKm07aecqZHV4GqG3K",
       "fillStyle": "solid",
@@ -852,7 +852,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848410,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -1896,7 +1896,7 @@
       "containerId": "RVWrVoEX57WD-8I7Yqgyv",
       "originalText": "Interacts",
       "lineHeight": 1.25,
-      "baseline": 18
+      "baseline": 21
     },
     {
       "type": "arrow",
@@ -1997,7 +1997,7 @@
       "containerId": "txPR_mQ9oEIo06r2Pu3b9",
       "originalText": "Your Instance\nThe Way your body\ncame in world\nsame way \neverything came\nfrom  \nAbsolute Reality",
       "lineHeight": 1.25,
-      "baseline": 168
+      "baseline": 171
     },
     {
       "type": "arrow",
@@ -2086,12 +2086,12 @@
       "containerId": "p_qjV3c-wxTzL-ZIcSE7z",
       "originalText": "Ego thinks you are all this  but all this is Temprory nothin is permanent",
       "lineHeight": 1.25,
-      "baseline": 93
+      "baseline": 96
     },
     {
       "type": "text",
-      "version": 1525,
-      "versionNonce": 755824013,
+      "version": 1526,
+      "versionNonce": 1087859379,
       "isDeleted": false,
       "id": "FXgveFYabKqTHh5ofBCPP",
       "fillStyle": "solid",
@@ -2116,7 +2116,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198875,
+      "updated": 1795341848411,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -2175,8 +2175,8 @@
     },
     {
       "type": "text",
-      "version": 204,
-      "versionNonce": 671921741,
+      "version": 205,
+      "versionNonce": 1789922813,
       "isDeleted": false,
       "id": "9x_TfU2KDMdX0IteySVjj",
       "fillStyle": "solid",
@@ -2201,7 +2201,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198875,
+      "updated": 1795341848411,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -2216,8 +2216,8 @@
     },
     {
       "type": "text",
-      "version": 390,
-      "versionNonce": 1998218413,
+      "version": 391,
+      "versionNonce": 1654496339,
       "isDeleted": false,
       "id": "J6_1OFg1c2orZUJudkC2k",
       "fillStyle": "solid",
@@ -2242,7 +2242,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198875,
+      "updated": 1795341848411,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -2309,8 +2309,8 @@
     },
     {
       "type": "text",
-      "version": 65,
-      "versionNonce": 10542445,
+      "version": 66,
+      "versionNonce": 1423394397,
       "isDeleted": false,
       "id": "yvbb_CZ8VV6Npt4XQQZwD",
       "fillStyle": "solid",
@@ -2330,7 +2330,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198875,
+      "updated": 1795341848411,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -2434,7 +2434,7 @@
       "containerId": "N5F9YPIBNyDOwOrISljHf",
       "originalText": "And updates the Knowlegde in Memory",
       "lineHeight": 1.25,
-      "baseline": 43
+      "baseline": 46
     },
     {
       "type": "rectangle",
@@ -2552,7 +2552,7 @@
       "containerId": "X4lLuLIbaex6V7J-zCQKE",
       "originalText": "Helps in\nMaking simulations Better\nSo that you can interact with  \nReality in better way",
       "lineHeight": 1.25,
-      "baseline": 93
+      "baseline": 96
     },
     {
       "type": "arrow",
@@ -2689,7 +2689,7 @@
       "containerId": "WpO7Hf6YgNe-pL_qAFEVx",
       "originalText": "Addictions\nDrinking\nSmoking\nVacations\nPorn\nStress Eating\nThe problem with this is\nthey give pleasure\nbut they\nthis solution uses same \nresources but problem\nremains unsolved",
       "lineHeight": 1.25,
-      "baseline": 293
+      "baseline": 296
     },
     {
       "type": "line",
@@ -2785,8 +2785,8 @@
     },
     {
       "type": "text",
-      "version": 307,
-      "versionNonce": 1009367949,
+      "version": 308,
+      "versionNonce": 2079103475,
       "isDeleted": false,
       "id": "awCAlSAKinb2dX468wXnR",
       "fillStyle": "solid",
@@ -2811,7 +2811,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198875,
+      "updated": 1795341848411,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -2874,8 +2874,8 @@
     },
     {
       "type": "text",
-      "version": 305,
-      "versionNonce": 1060109389,
+      "version": 306,
+      "versionNonce": 2050519741,
       "isDeleted": false,
       "id": "bl8ll1UNT5ztzDtlwiEJa",
       "fillStyle": "solid",
@@ -2900,7 +2900,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198875,
+      "updated": 1795341848412,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -2963,8 +2963,8 @@
     },
     {
       "type": "text",
-      "version": 361,
-      "versionNonce": 2024606989,
+      "version": 362,
+      "versionNonce": 969597843,
       "isDeleted": false,
       "id": "QA8USzeHwXNKeSL4jnMe4",
       "fillStyle": "solid",
@@ -2989,7 +2989,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848412,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3093,7 +3093,7 @@
       "containerId": "U9pUKS-ZsuHC-zUN48Qds",
       "originalText": "Core Needs",
       "lineHeight": 1.25,
-      "baseline": 18
+      "baseline": 21
     },
     {
       "type": "arrow",
@@ -3186,12 +3186,12 @@
       "containerId": "sanUXK3NatMCc4xnnkiew",
       "originalText": "Canmot be in comtrol\nCannot learn and understand Anything properly because it never reaches truth = Shallow learning\nthe one who is so self obssed only \"loves some one until that  gives him her happyness or fullfills needs\"",
       "lineHeight": 1.25,
-      "baseline": 118
+      "baseline": 121
     },
     {
       "type": "text",
-      "version": 152,
-      "versionNonce": 1069696237,
+      "version": 153,
+      "versionNonce": 1198854941,
       "isDeleted": false,
       "id": "QkBYYSmzfDVj0SOXwyy-R",
       "fillStyle": "solid",
@@ -3216,7 +3216,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848412,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3283,8 +3283,8 @@
     },
     {
       "type": "text",
-      "version": 56,
-      "versionNonce": 1149087149,
+      "version": 57,
+      "versionNonce": 1684994355,
       "isDeleted": false,
       "id": "Fc18TYAHb_HjnJyVfMUBg",
       "fillStyle": "solid",
@@ -3309,7 +3309,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848412,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3413,7 +3413,7 @@
       "containerId": "1Pj4YvFZfMptP4xhhWNXj",
       "originalText": "I dont wnat to live in illusions ",
       "lineHeight": 1.25,
-      "baseline": 43
+      "baseline": 46
     },
     {
       "type": "arrow",
@@ -3465,8 +3465,8 @@
     },
     {
       "type": "text",
-      "version": 581,
-      "versionNonce": 1759964973,
+      "version": 582,
+      "versionNonce": 419342205,
       "isDeleted": false,
       "id": "WYNegeNzOylgfOJYMG1BO",
       "fillStyle": "solid",
@@ -3491,7 +3491,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848412,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3506,8 +3506,8 @@
     },
     {
       "type": "text",
-      "version": 98,
-      "versionNonce": 368738701,
+      "version": 99,
+      "versionNonce": 2034195155,
       "isDeleted": false,
       "id": "JfJhQU3sV_qLNYh8gxSQk",
       "fillStyle": "solid",
@@ -3527,7 +3527,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848412,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3542,8 +3542,8 @@
     },
     {
       "type": "text",
-      "version": 36,
-      "versionNonce": 1403832301,
+      "version": 37,
+      "versionNonce": 1092005853,
       "isDeleted": false,
       "id": "tbOSoR4syT_LrSvgjsmWi",
       "fillStyle": "solid",
@@ -3563,7 +3563,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848413,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3578,8 +3578,8 @@
     },
     {
       "type": "text",
-      "version": 15,
-      "versionNonce": 67584589,
+      "version": 16,
+      "versionNonce": 80906355,
       "isDeleted": false,
       "id": "J4-ES80KIdlff9eRHs1kV",
       "fillStyle": "solid",
@@ -3599,7 +3599,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848413,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3614,8 +3614,8 @@
     },
     {
       "type": "text",
-      "version": 432,
-      "versionNonce": 199454893,
+      "version": 433,
+      "versionNonce": 1305390141,
       "isDeleted": false,
       "id": "uTIvFtDtEiwncwV0-9Ma-",
       "fillStyle": "solid",
@@ -3644,7 +3644,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848413,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3659,8 +3659,8 @@
     },
     {
       "type": "text",
-      "version": 81,
-      "versionNonce": 2028655373,
+      "version": 82,
+      "versionNonce": 1022296595,
       "isDeleted": false,
       "id": "shB_ZLTEQthK3mJAyfoNS",
       "fillStyle": "solid",
@@ -3680,7 +3680,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848413,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3695,8 +3695,8 @@
     },
     {
       "type": "text",
-      "version": 700,
-      "versionNonce": 1737943405,
+      "version": 701,
+      "versionNonce": 252189853,
       "isDeleted": false,
       "id": "7xo0I0s9npFeiZLq7gM1p",
       "fillStyle": "solid",
@@ -3716,7 +3716,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848413,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3731,8 +3731,8 @@
     },
     {
       "type": "text",
-      "version": 64,
-      "versionNonce": 691090381,
+      "version": 65,
+      "versionNonce": 1519077299,
       "isDeleted": false,
       "id": "Fn1ROwnF_T_jgYd1yu5nw",
       "fillStyle": "solid",
@@ -3752,7 +3752,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848413,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3860,12 +3860,12 @@
       "containerId": "6z10WA6Si6qgeUE2mze5z",
       "originalText": "What is issue in this.",
       "lineHeight": 1.25,
-      "baseline": 18
+      "baseline": 21
     },
     {
       "type": "text",
-      "version": 341,
-      "versionNonce": 1118063341,
+      "version": 342,
+      "versionNonce": 1551139069,
       "isDeleted": false,
       "id": "829CO9jGv7GY9eETCRGVm",
       "fillStyle": "solid",
@@ -3890,7 +3890,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848413,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -3905,8 +3905,8 @@
     },
     {
       "type": "text",
-      "version": 65,
-      "versionNonce": 1326867789,
+      "version": 66,
+      "versionNonce": 869128531,
       "isDeleted": false,
       "id": "pMq0Bl5PlSWwa0zrRRqtx",
       "fillStyle": "solid",
@@ -3931,7 +3931,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848414,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4054,8 +4054,8 @@
     },
     {
       "type": "text",
-      "version": 303,
-      "versionNonce": 422898797,
+      "version": 304,
+      "versionNonce": 462772573,
       "isDeleted": false,
       "id": "Y6JgY9W64mvCzelXlPxlM",
       "fillStyle": "solid",
@@ -4088,7 +4088,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848414,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4196,12 +4196,12 @@
       "containerId": "onoOxHJ-Av84tw0Z-jemM",
       "originalText": "What is the problem?",
       "lineHeight": 1.25,
-      "baseline": 18
+      "baseline": 21
     },
     {
       "type": "text",
-      "version": 155,
-      "versionNonce": 1384073101,
+      "version": 156,
+      "versionNonce": 369964787,
       "isDeleted": false,
       "id": "-Mf7_R9ul0gX-IvgHCaqw",
       "fillStyle": "solid",
@@ -4226,7 +4226,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848414,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4241,8 +4241,8 @@
     },
     {
       "type": "text",
-      "version": 74,
-      "versionNonce": 1873333741,
+      "version": 75,
+      "versionNonce": 96216509,
       "isDeleted": false,
       "id": "el0Q-Un85w3EIW80r5BLC",
       "fillStyle": "solid",
@@ -4267,7 +4267,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848414,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4338,8 +4338,8 @@
     },
     {
       "type": "text",
-      "version": 98,
-      "versionNonce": 1897264813,
+      "version": 99,
+      "versionNonce": 1607458963,
       "isDeleted": false,
       "id": "FuBm-Hxdb3WZ_N4o07oiD",
       "fillStyle": "solid",
@@ -4364,7 +4364,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848414,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4379,8 +4379,8 @@
     },
     {
       "type": "text",
-      "version": 350,
-      "versionNonce": 1641847053,
+      "version": 351,
+      "versionNonce": 772433437,
       "isDeleted": false,
       "id": "TlugLpLTBxxlupRV2cQF1",
       "fillStyle": "solid",
@@ -4400,7 +4400,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848415,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4415,8 +4415,8 @@
     },
     {
       "type": "text",
-      "version": 289,
-      "versionNonce": 442494829,
+      "version": 290,
+      "versionNonce": 1523340851,
       "isDeleted": false,
       "id": "cf4VWbyAznbiW1uCWpwct",
       "fillStyle": "solid",
@@ -4436,7 +4436,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848415,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4451,8 +4451,8 @@
     },
     {
       "type": "text",
-      "version": 69,
-      "versionNonce": 1760131533,
+      "version": 70,
+      "versionNonce": 1198627453,
       "isDeleted": false,
       "id": "du1y7_wYnVt6gx5dhvpTB",
       "fillStyle": "solid",
@@ -4472,7 +4472,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848415,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4487,8 +4487,8 @@
     },
     {
       "type": "text",
-      "version": 64,
-      "versionNonce": 378714157,
+      "version": 65,
+      "versionNonce": 1441339347,
       "isDeleted": false,
       "id": "8AdTUF8qVPVf7J1fNx_Xc",
       "fillStyle": "solid",
@@ -4508,7 +4508,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848415,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4567,8 +4567,8 @@
     },
     {
       "type": "text",
-      "version": 136,
-      "versionNonce": 1035620589,
+      "version": 137,
+      "versionNonce": 716391133,
       "isDeleted": false,
       "id": "HOByjQGAqME1AqdKJz9aW",
       "fillStyle": "solid",
@@ -4588,7 +4588,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848415,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4655,8 +4655,8 @@
     },
     {
       "type": "text",
-      "version": 170,
-      "versionNonce": 1424144813,
+      "version": 171,
+      "versionNonce": 2134680947,
       "isDeleted": false,
       "id": "rFyYzdYyjJCzkXHDyoYux",
       "fillStyle": "solid",
@@ -4681,7 +4681,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848416,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4696,8 +4696,8 @@
     },
     {
       "type": "text",
-      "version": 523,
-      "versionNonce": 1427700749,
+      "version": 524,
+      "versionNonce": 476110653,
       "isDeleted": false,
       "id": "TlLcfjCc6dN8D1LtmtlRw",
       "fillStyle": "solid",
@@ -4717,7 +4717,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848416,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4732,8 +4732,8 @@
     },
     {
       "type": "text",
-      "version": 113,
-      "versionNonce": 1310192237,
+      "version": 114,
+      "versionNonce": 2114813715,
       "isDeleted": false,
       "id": "pIbv5usT05cJGaNGI0xtS",
       "fillStyle": "solid",
@@ -4758,7 +4758,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848416,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4773,8 +4773,8 @@
     },
     {
       "type": "text",
-      "version": 87,
-      "versionNonce": 212409549,
+      "version": 88,
+      "versionNonce": 1390145437,
       "isDeleted": false,
       "id": "CU5t3KgF_YmOGNiSrH8Fd",
       "fillStyle": "solid",
@@ -4803,7 +4803,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848416,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4922,8 +4922,8 @@
     },
     {
       "type": "text",
-      "version": 191,
-      "versionNonce": 265868269,
+      "version": 192,
+      "versionNonce": 1288840371,
       "isDeleted": false,
       "id": "a92URfnrZRYnWp2hWEsVg",
       "fillStyle": "solid",
@@ -4948,7 +4948,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848416,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4963,8 +4963,8 @@
     },
     {
       "type": "text",
-      "version": 147,
-      "versionNonce": 1993461325,
+      "version": 148,
+      "versionNonce": 1012265981,
       "isDeleted": false,
       "id": "ZSsKxt3FM_bprQYOVVA10",
       "fillStyle": "solid",
@@ -4989,7 +4989,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1794023198876,
+      "updated": 1795341848417,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -5145,12 +5145,12 @@
       "containerId": "_lE9grv6Izk0LOy1joqmK",
       "originalText": "Clean \nAction ",
       "lineHeight": 1.25,
-      "baseline": 43
+      "baseline": 46
     },
     {
       "type": "text",
-      "version": 201,
-      "versionNonce": 206946253,
+      "version": 202,
+      "versionNonce": 1395725907,
       "isDeleted": false,
       "id": "0dJbox5p9161Pa1wIEu4i",
       "fillStyle": "solid",
@@ -5170,7 +5170,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848417,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -5185,8 +5185,8 @@
     },
     {
       "type": "text",
-      "version": 168,
-      "versionNonce": 1350975021,
+      "version": 169,
+      "versionNonce": 80768093,
       "isDeleted": false,
       "id": "K_Y7bT5fe6MNqfWXvi4Cx",
       "fillStyle": "solid",
@@ -5206,7 +5206,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198876,
+      "updated": 1795341848417,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -5221,8 +5221,8 @@
     },
     {
       "type": "embeddable",
-      "version": 59,
-      "versionNonce": 473907491,
+      "version": 60,
+      "versionNonce": 882834675,
       "isDeleted": false,
       "id": "DuyUrotbXm5H6EAD6APtB",
       "fillStyle": "solid",
@@ -5244,7 +5244,7 @@
         "type": 3
       },
       "boundElements": [],
-      "updated": 1794023198907,
+      "updated": 1795341848355,
       "link": "https://www.youtube.com/shorts/7bfxJQI-Q3c",
       "locked": false,
       "validated": true
@@ -5325,7 +5325,7 @@
       "containerId": "wZKqR3rhOaiVcUOKCFJJ4",
       "originalText": "Ātman / Pure Consciousness",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -5395,7 +5395,7 @@
       "containerId": "QhIWKm09C8IU_w5EX8pZL",
       "originalText": "sole truly real level",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -5465,7 +5465,7 @@
       "containerId": "iIH8VMInkAhdkKk6DiuFn",
       "originalText": "Properties",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -5535,7 +5535,7 @@
       "containerId": "BLTQe41DZEludvJsPYhEC",
       "originalText": "changeless",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -5605,7 +5605,7 @@
       "containerId": "VbGdX03zqm9OZIVIN-CIM",
       "originalText": "undivided awareness",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -5675,7 +5675,7 @@
       "containerId": "qtPtTYoEoOI8zQZOffnrG",
       "originalText": "Flow",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -5745,7 +5745,7 @@
       "containerId": "vfTKbUFyqirsIJ9XYhZHx",
       "originalText": "Step 1: 1. Ātman",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -5815,7 +5815,7 @@
       "containerId": "lFcxi9WbLOpfJM8y4ElWR",
       "originalText": "Step 2: 2. Māyā (power of illusion)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -5885,7 +5885,7 @@
       "containerId": "ZF-hlZj858mYyD6SJMsEO",
       "originalText": "Step 3: 3. Avyakt (unmanifest causal layer)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -5955,7 +5955,7 @@
       "containerId": "NuOj_RsM_5tzckn_3_Nzw",
       "originalText": "Step 4: 4. Vyāvahārika (transactional reality)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6025,7 +6025,7 @@
       "containerId": "ej1Wq3bs__KYtb5RmMHJf",
       "originalText": "Step 5: 5. Interaction with world",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6095,7 +6095,7 @@
       "containerId": "25BxG73NtFd5i6m4BdVFg",
       "originalText": "Step 6: 6. Vasana → Kāma → Karma loop",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6165,7 +6165,7 @@
       "containerId": "Q6IrZcc2VwbWyPu9iHLjU",
       "originalText": "Step 7: 7. Bandhan (bondage)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6235,7 +6235,7 @@
       "containerId": "KmyqX3X60cnluEmQzGRCT",
       "originalText": "Produces",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -6305,7 +6305,7 @@
       "containerId": "9tHjXWJbiuWtuKl103CZ0",
       "originalText": "Māyā → projects lower realities",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6383,7 +6383,7 @@
       "containerId": "nHdlAtBEXMQFq8bCh1Mu1",
       "originalText": "Contains",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -6461,7 +6461,7 @@
       "containerId": "mOuF20OjEMpogPUfXemYM",
       "originalText": "Māyā",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -6535,7 +6535,7 @@
       "containerId": "p3Of112bJVD7MCPPAOve7",
       "originalText": "Linked To → projects Avyakt & Vyāvahārika",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6609,7 +6609,7 @@
       "containerId": "9j_jLWxggHSVDTHkDHnBk",
       "originalText": "Avyakt (Unmanifest causal layer)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6679,7 +6679,7 @@
       "containerId": "aL8p1AemW2MSWV5amE7Ij",
       "originalText": "seed-state of universe",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6749,7 +6749,7 @@
       "containerId": "hnZy8n8m8C9EVu_HEaVdM",
       "originalText": "Properties",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -6819,7 +6819,7 @@
       "containerId": "bl6kdyZU58LmKZx6Z9pLn",
       "originalText": "not yet names & forms",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -6889,7 +6889,7 @@
       "containerId": "pp2mOecolfD07woBcsNa_",
       "originalText": "Linked To",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -6959,7 +6959,7 @@
       "containerId": "q7NWcEFfCsUqbPTfMDMMP",
       "originalText": "bridge between Absolute & Vyāvahārika",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -7037,7 +7037,7 @@
       "containerId": "V3vUbMK7sfaA2_hRxuzRe",
       "originalText": "Vyāvahārika (Transactional Reality)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -7119,7 +7119,7 @@
       "containerId": "OaabKbr93XFkMqdg9TY9e",
       "originalText": "Contains",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -7189,7 +7189,7 @@
       "containerId": "eKSwGLFGqTUxV7Fp_oaAL",
       "originalText": "Subtle body\n• mind\n• buddhi (intellect)\n• ahaṃkāra (ego)",
       "lineHeight": 1.25,
-      "baseline": 83
+      "baseline": 86
     },
     {
       "type": "rectangle",
@@ -7263,7 +7263,7 @@
       "containerId": "TXqB0HNDndEoEQLXr74N6",
       "originalText": "Gross body",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -7337,7 +7337,7 @@
       "containerId": "G9Ho8QDJnmOGQUueFT2Kn",
       "originalText": "physical organism",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -7415,7 +7415,7 @@
       "containerId": "k1GRb-QMJGRgXL5OlLL8E",
       "originalText": "Produces",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -7489,7 +7489,7 @@
       "containerId": "xHpLk62SwckR1_KgYaLz7",
       "originalText": "world interaction",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -7567,7 +7567,7 @@
       "containerId": "OeRfsZyPgpRk5Wn_2eyQc",
       "originalText": "Flow",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -7637,7 +7637,7 @@
       "containerId": "NBtc9csbgP0vF87RMVjZ8",
       "originalText": "Step 1: Vasana → Kāma → Karma → Bandhan",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -7715,7 +7715,7 @@
       "containerId": "EEZzy9_XXGy_1xEvOBQkx",
       "originalText": "Linked To",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -7789,7 +7789,7 @@
       "containerId": "vfThkdRg1Jr6WpQdcApYc",
       "originalText": "Vasana-Kāma-Karma loop → Bandhan",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -7859,7 +7859,7 @@
       "containerId": "T8Asg3wDBZmtlTTMyQEgr",
       "originalText": "Prātibhāsika (Apparent Reality)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -7929,7 +7929,7 @@
       "containerId": "tiJvTpK-BiknQyIeJKkIS",
       "originalText": "Examples\n• dream\n• hallucination\n• misperception",
       "lineHeight": 1.25,
-      "baseline": 83
+      "baseline": 86
     },
     {
       "type": "rectangle",
@@ -7999,7 +7999,7 @@
       "containerId": "PPH9H5coGu4_xnpY9csWp",
       "originalText": "Properties",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -8069,7 +8069,7 @@
       "containerId": "jxuNU25TIAJ-GhwUh_6-K",
       "originalText": "ephemeral",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -8139,7 +8139,7 @@
       "containerId": "Rg1t_nQ55wtX4KJZZNCpR",
       "originalText": "disappears on waking / correct knowledge",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "arrow",
@@ -10225,7 +10225,7 @@
       "containerId": "Bc9uoe-zsg0I4xkxeo13k",
       "originalText": "Brahman / Ātman (Pure Consciousness)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -10299,7 +10299,7 @@
       "containerId": "Yl5EETkFafmff5oYWkc1-",
       "originalText": "Nature",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -10369,7 +10369,7 @@
       "containerId": "pVT7hWlRxctdWc3IURLv0",
       "originalText": "sole absolute reality (Pāramārthika-sattā)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -10439,7 +10439,7 @@
       "containerId": "lvYTPjzIsGAC2OxcErC9t",
       "originalText": "changeless",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -10509,7 +10509,7 @@
       "containerId": "3IWQcJbxu6JCiTPjaYclD",
       "originalText": "non-dual",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -10579,7 +10579,7 @@
       "containerId": "HOVuMoO0nqSMycLH2ITwx",
       "originalText": "self-luminous awareness",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -10649,7 +10649,7 @@
       "containerId": "pAsC0A8Fa7tQNRwfFAEpH",
       "originalText": "not divided by body, mind, or world",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -10719,7 +10719,7 @@
       "containerId": "qoIc52PNVNSvl3FxFBbx8",
       "originalText": "Relation to Appearance",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -10789,7 +10789,7 @@
       "containerId": "ZHCw3y_B7ZTG2y1t7FHXN",
       "originalText": "Māyā depends on Brahman",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -10859,7 +10859,7 @@
       "containerId": "VMdxGz4WwC0483XvFFryO",
       "originalText": "Brahman is not truly modified",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -10929,7 +10929,7 @@
       "containerId": "a5DcH0zP_m_2wCLzIhEFP",
       "originalText": "world is appearance, not real transformation",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11007,7 +11007,7 @@
       "containerId": "Vj56cdDB50NwerZgaKk6n",
       "originalText": "Levels of Reality",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11077,7 +11077,7 @@
       "containerId": "s83L45Vl97IKvRx7jC2WK",
       "originalText": "1. Pāramārthika",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -11147,7 +11147,7 @@
       "containerId": "_glKDOmSBEASTXmyPjsx9",
       "originalText": "Brahman alone is absolutely real",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11221,7 +11221,7 @@
       "containerId": "3nyUoqiPjk9Pk8QKGeCHJ",
       "originalText": "2. Vyāvahārika\n• empirical / transactional reality\n• governed by causation, karma, dharma\n• includes jīva, īśvara, jagat\n• valid until Brahma-jñāna",
       "lineHeight": 1.25,
-      "baseline": 150
+      "baseline": 153
     },
     {
       "type": "rectangle",
@@ -11295,7 +11295,7 @@
       "containerId": "Bg5KpEKvUxtW5jg1BeExq",
       "originalText": "3. Prātibhāsika\n• apparent / illusory reality\n• dream\n• hallucination\n• rope-snake type misperception\n• sublated by clearer knowledge",
       "lineHeight": 1.25,
-      "baseline": 195
+      "baseline": 198
     },
     {
       "type": "rectangle",
@@ -11369,7 +11369,7 @@
       "containerId": "wmLxrBYjZj6y7AMPMXZiu",
       "originalText": "Māyā",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -11439,7 +11439,7 @@
       "containerId": "JgnV8N3blqg2C_InsWeaR",
       "originalText": "beginningless ignorance-power",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11509,7 +11509,7 @@
       "containerId": "Y9gxUHLPOpZWrX1R6xS7e",
       "originalText": "dependent on Brahman",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11579,7 +11579,7 @@
       "containerId": "upjQbU_0wanY55TbHg_U3",
       "originalText": "neither absolutely real nor absolutely unreal",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11649,7 +11649,7 @@
       "containerId": "pK-TRfYtrLPzaeCACqJQs",
       "originalText": "cause of appearance of name-form",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11723,7 +11723,7 @@
       "containerId": "kbPdfCiI4HTxKxokmZ0PX",
       "originalText": "contains unmanifest seed-state of world",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11801,7 +11801,7 @@
       "containerId": "jwSMUuVVXDADbdG9uDfGm",
       "originalText": "Avyakta / Unmanifest",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11871,7 +11871,7 @@
       "containerId": "xh2r_ss8Bzv31ORJ4ZW12",
       "originalText": "causal condition within Māyā",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -11941,7 +11941,7 @@
       "containerId": "q-9dbn0xKUYxetkcvZ1pi",
       "originalText": "seed-state of universe",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12015,7 +12015,7 @@
       "containerId": "XCqxxdAwfOBep9rw3UPzi",
       "originalText": "undifferentiated potential for manifestation",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12089,7 +12089,7 @@
       "containerId": "ymyz_aiEqA1bguUN1DNIK",
       "originalText": "bridge between causal and manifest appearance",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12167,7 +12167,7 @@
       "containerId": "ZMzJ4lDz5P74IsiF8vSh9",
       "originalText": "Manifest Empirical Order (Vyāvahārika)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12249,7 +12249,7 @@
       "containerId": "RDof3lpm2amFPjVl1AOVc",
       "originalText": "Jīva",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -12323,7 +12323,7 @@
       "containerId": "z7O5MvW5wsK0-0b99lRnW",
       "originalText": "identifies with body-mind complex",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12397,7 +12397,7 @@
       "containerId": "F_qoyc4neWUgg_vu_ZjuS",
       "originalText": "experiences bondage",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12471,7 +12471,7 @@
       "containerId": "UGfeLlIcMSnj6s88HnhKl",
       "originalText": "Subtle Body (Sūkṣma-śarīra)\n• mind (manas)\n• intellect (buddhi)\n• ego (ahaṃkāra)\n• memory / inner instrument",
       "lineHeight": 1.25,
-      "baseline": 150
+      "baseline": 153
     },
     {
       "type": "rectangle",
@@ -12545,7 +12545,7 @@
       "containerId": "yMfTmG8jVNbGIGsnQIYng",
       "originalText": "Gross Body (Sthūla-śarīra)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12619,7 +12619,7 @@
       "containerId": "zv-0Gx2aGjiEeb4N7qbYb",
       "originalText": "physical organism",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12693,7 +12693,7 @@
       "containerId": "_Zb4RUZSFz2IXXDY2t4ta",
       "originalText": "Bondage Loop\n• avidyā (ignorance)\n• adhyāsa (superimposition)\n• ahaṃkāra (“I am body-mind”)\n• vāsanā (latent tendency)\n• kāma (desire)\n• karma (action)\n• phala (result)\n• further vāsanās",
       "lineHeight": 1.25,
-      "baseline": 263
+      "baseline": 266
     },
     {
       "type": "rectangle",
@@ -12767,7 +12767,7 @@
       "containerId": "GMuiUtopWOg5-jJM-zpNq",
       "originalText": "Liberation",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -12837,7 +12837,7 @@
       "containerId": "hdrSp0nKjvtTPLmJDl5Ii",
       "originalText": "by discrimination (viveka)",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12907,7 +12907,7 @@
       "containerId": "x7xQ9AbQ4lp57FpfKiXdr",
       "originalText": "through knowledge of Self",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -12977,7 +12977,7 @@
       "containerId": "R4Ofqm652U_Baayd_O9rz",
       "originalText": "sublation of ignorance",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -13047,7 +13047,7 @@
       "containerId": "E1wtS2W7ShuReNjrQlMKQ",
       "originalText": "recognition that jīva is non-different from Brahman",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -13121,7 +13121,7 @@
       "containerId": "HDTGqT3SpgTDT-BiNpqHp",
       "originalText": "not production of liberation, but discovery of what already is",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -13195,7 +13195,7 @@
       "containerId": "0cot2eSR6vlxLnyCCtlLu",
       "originalText": "Key Insight",
       "lineHeight": 1.25,
-      "baseline": 15
+      "baseline": 18
     },
     {
       "type": "rectangle",
@@ -13265,7 +13265,7 @@
       "containerId": "v1ewilYpVgCU7lL0snBXj",
       "originalText": "Brahman is the only absolute reality",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -13335,7 +13335,7 @@
       "containerId": "GC_upJF_RTKxC5rlGLN4B",
       "originalText": "Vyāvahārika is empirically valid but not ultimate",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -13405,7 +13405,7 @@
       "containerId": "vAxO8XM0h451ueFgu74Xn",
       "originalText": "Prātibhāsika is individually apparent and easily sublated",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "rectangle",
@@ -13475,7 +13475,7 @@
       "containerId": "NB-9SRQovLaWw7G8_sBlq",
       "originalText": "liberation is seeing the Real behind all appearances",
       "lineHeight": 1.25,
-      "baseline": 38
+      "baseline": 41
     },
     {
       "type": "arrow",
@@ -15815,8 +15815,8 @@
     },
     {
       "type": "embeddable",
-      "version": 23,
-      "versionNonce": 992679565,
+      "version": 24,
+      "versionNonce": 647086013,
       "isDeleted": false,
       "id": "xejealo71XPeg0XafQOwI",
       "fillStyle": "solid",
@@ -15838,15 +15838,15 @@
         "type": 3
       },
       "boundElements": [],
-      "updated": 1794023198907,
+      "updated": 1795341848355,
       "link": "https://www.youtube.com/watch?v=up_INDFLYBY",
       "locked": false,
       "validated": true
     },
     {
       "type": "embeddable",
-      "version": 32,
-      "versionNonce": 832644291,
+      "version": 33,
+      "versionNonce": 339273363,
       "isDeleted": false,
       "id": "hZ-yLc_Hh2CcdLpzA_U55",
       "fillStyle": "solid",
@@ -15868,15 +15868,15 @@
         "type": 3
       },
       "boundElements": [],
-      "updated": 1794023198907,
+      "updated": 1795341848355,
       "link": "https://www.youtube.com/watch?v=f9EkpPR4xKU",
       "locked": false,
       "validated": true
     },
     {
       "type": "text",
-      "version": 31,
-      "versionNonce": 1904975789,
+      "version": 32,
+      "versionNonce": 1073796083,
       "isDeleted": false,
       "id": "TGWjRM1-NwgI43P2Rroog",
       "fillStyle": "solid",
@@ -15896,7 +15896,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1794023198878,
+      "updated": 1795341848417,
       "link": null,
       "locked": false,
       "fontSize": 20,
